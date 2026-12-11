@@ -11,7 +11,7 @@ This document consolidates the complete, code-verified documentation of the CLAB
 
 The project builds a strictly leakage-free, interpretable machine-learning pipeline that predicts the individual risk of definite CLABSI during central venous catheterization in ICU patients. It emphasizes SHAP-based explanation, calibrated probabilities (Sigmoid/Platt scaling), clinical utility via Decision Curve Analysis, and generalizability across ICUs through a manual Leave-One-ICU-Out (LOIO) cross-validation framework.
 
-**Status: Under Active Development (Research Prototype).** The pipeline is implemented end-to-end and ready for execution, but the notebook has not yet been run — all output cells are empty and no performance metrics are frozen [1]. **Research use only:** the models are exploratory and are not intended, validated, or approved for clinical decision-making, patient management, or diagnosis.
+**Research use only:** the models are exploratory and are not intended, validated, or approved for clinical decision-making, patient management, or diagnosis.
 
 ## 3 Scope & Context: Scientific Motivation
 
@@ -101,7 +101,7 @@ When executed, the pipeline systematically exports the following reproducible ar
 
 ## 8 Benchmarking Pipeline & LOIO Framework (Added 2026-09-07)
 
-A parallel Python benchmarking script (`clabsi_full_benchmark.py`) has been added to enable systematic comparison of Linear SVM, Logistic Regression, Random Forest, XGBoost, and MLP under identical conditions.
+A parallel Python benchmarking script (`Benchmarking.py`) has been added to enable systematic comparison of Linear SVM, Logistic Regression, Random Forest, XGBoost, and MLP under identical conditions.
 
 ### 8.1 Benchmarking Architecture
 
@@ -138,8 +138,8 @@ CLABSI-prediction-model/
 ├── .gitignore
 ├── LICENSE
 ├── README.md
-├── Under-development-SVM-model.ipynb
-├── clabsi_full_benchmark.py
+├── SVM-model.ipynb
+├── Benchmarking.py
 └── requirements.txt
 
 ### 9.3 Installation & environment setup (Python 3.9+)
